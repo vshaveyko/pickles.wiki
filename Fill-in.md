@@ -47,6 +47,7 @@
            | form "User profile" | Date of birth (datepicker) | 23.12.1998 |
          ```
 
+---------------------------------------------------------------------
 
 `When (?:|I )attach the file "([^"]*)" to "([^"]*)"( within (?:.*))?`
 
@@ -63,6 +64,8 @@
        3. within block identifier
     + within part is optional
       
+---------------------------------------------------------------------
+
 `When (?:|I )(?:fill|select)(?: "([^"]*)")?(?: with "([^"]*)")?( within (?:.*))?`
 
    ##### Examples:
