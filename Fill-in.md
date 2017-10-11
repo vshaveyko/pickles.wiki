@@ -1,4 +1,4 @@
-1. `When (?:|I )fill in the following:( within (?:.*))?`
+`When (?:|I )fill in the following:( within (?:.*))?`
 
   ##### Examples:
    ```rb
@@ -48,7 +48,7 @@
          ```
 
 
-2.  `When (?:|I )attach the file "([^"]*)" to "([^"]*)"( within (?:.*))?`
+`When (?:|I )attach the file "([^"]*)" to "([^"]*)"( within (?:.*))?`
 
    ##### Examples:
      ```rb
@@ -63,7 +63,7 @@
        3. within block identifier
     + within part is optional
       
-4.  `When (?:|I )(?:fill|select)(?: "([^"]*)")?(?: with "([^"]*)")?( within (?:.*))?`
+`When (?:|I )(?:fill|select)(?: "([^"]*)")?(?: with "([^"]*)")?( within (?:.*))?`
 
    ##### Examples:
      ```rb
